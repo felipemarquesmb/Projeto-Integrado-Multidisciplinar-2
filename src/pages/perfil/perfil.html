@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
+
   <header class="header">
     <div class="container header-content">
       <a href="../home/home.html" class="logo">
@@ -29,28 +30,34 @@
 
   <main class="container">
     <section class="perfil-header">
-      <div class="avatar">
-        <i class="fas fa-user"></i>
-      </div>
+      <div class="avatar"><i class="fas fa-user"></i></div>
       <div class="perfil-info">
         <h1>Usuário NextMovie</h1>
         <p>@usuario • Membro desde 2026</p>
         <div class="stats">
-          <div><strong>0</strong><span>Favoritos</span></div>
-          <div><strong>0</strong><span>Avaliados</span></div>
-          <div><strong>0</strong><span>Histórico</span></div>
+          <div><strong id="stat-favoritos">0</strong><span>Favoritos</span></div>
+          <div><strong id="stat-avaliados">0</strong><span>Avaliados</span></div>
+          <div><strong id="stat-historico">0</strong><span>Histórico</span></div>
         </div>
       </div>
     </section>
 
     <section class="section">
       <h2>Histórico recente</h2>
-      <div class="movies-row" id="historico"></div>
+      <div class="movies-row" id="lista-historico"></div>
+      <p id="msg-historico-vazio" class="msg-vazio" style="display:none;">Você ainda não visualizou nenhum filme.</p>
     </section>
 
     <section class="section">
       <h2>Filmes avaliados</h2>
-      <div class="movies-row" id="avaliados"></div>
+      <div class="movies-row" id="lista-avaliados"></div>
+      <p id="msg-avaliados-vazio" class="msg-vazio" style="display:none;">Você ainda não avaliou nenhum filme.</p>
+    </section>
+
+    <section class="section">
+      <h2>Meus favoritos</h2>
+      <div class="movies-row" id="lista-favoritos-perfil"></div>
+      <p id="msg-favoritos-vazio" class="msg-vazio" style="display:none;">Você ainda não tem favoritos.</p>
     </section>
   </main>
 

@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
+
   <header class="header">
     <div class="container header-content">
       <a href="../home/home.html" class="logo">
@@ -28,7 +29,6 @@
   </header>
 
   <main>
-    
     <section class="filme-hero" id="filme-hero">
       <div class="filme-hero-overlay">
         <div class="container filme-hero-content">
@@ -44,7 +44,7 @@
             <p id="filme-sinopse" class="sinopse"></p>
             <div class="filme-actions">
               <button class="btn btn-primary" id="btn-favoritar">
-                <i class="fas fa-heart"></i> Favoritar
+                <i class="fas fa-heart"></i> <span id="texto-favoritar">Favoritar</span>
               </button>
               <button class="btn btn-outline" id="btn-trailer">
                 <i class="fas fa-play"></i> Trailer
@@ -56,12 +56,9 @@
     </section>
 
     <div class="container">
-      
       <section class="section">
         <h2>Elenco principal</h2>
-        <div class="elenco" id="filme-elenco">
-          
-        </div>
+        <div class="elenco" id="filme-elenco"></div>
       </section>
 
       <section class="section">
@@ -69,21 +66,43 @@
         <p id="filme-diretor" class="diretor"></p>
       </section>
 
-      
       <section class="section">
         <h2>Filmes semelhantes</h2>
         <div class="movies-row" id="filmes-semelhantes"></div>
       </section>
 
-      
+      <!-- AVALIAÇÃO -->
       <section class="section avaliar-section">
         <h2>Sua avaliação</h2>
+
         <div class="avaliar-box">
-          <div class="estrelas">
-            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <div class="estrelas" id="estrelas">
+            <i class="far fa-star" data-value="1"></i>
+            <i class="far fa-star" data-value="2"></i>
+            <i class="far fa-star" data-value="3"></i>
+            <i class="far fa-star" data-value="4"></i>
+            <i class="far fa-star" data-value="5"></i>
           </div>
-          <textarea placeholder="Escreva um comentário sobre o filme..." rows="4"></textarea>
-          <button class="btn btn-primary">Enviar avaliação</button>
+          <p class="nota-selecionada" id="nota-texto">Clique nas estrelas para avaliar</p>
+
+          <textarea id="comentario" placeholder="Escreva um comentário sobre o filme..." rows="4"></textarea>
+
+          <button class="btn btn-primary" id="btn-enviar-avaliacao">
+            <i class="fas fa-paper-plane"></i> Enviar avaliação
+          </button>
+
+          <p id="msg-sucesso" class="msg-sucesso" style="display:none;">
+            Avaliação salva com sucesso!
+          </p>
+        </div>
+
+        <div id="minha-avaliacao" class="minha-avaliacao" style="display:none;">
+          <h3>Sua avaliação anterior</h3>
+          <div class="avaliacao-card">
+            <div class="estrelas-readonly" id="estrelas-readonly"></div>
+            <p id="comentario-salvo"></p>
+            <small id="data-avaliacao"></small>
+          </div>
         </div>
       </section>
     </div>
